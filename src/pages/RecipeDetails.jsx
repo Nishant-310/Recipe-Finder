@@ -9,7 +9,7 @@ import {
 
 const RecipeDetails = () => {
   const { id } = useParams();
-  const navigate = useNavigate(); // automatically changes routes 
+  const navigate = useNavigate();
 
   const [recipe, setRecipe] = useState(null);
   const [loading, setLoading] = useState(true);

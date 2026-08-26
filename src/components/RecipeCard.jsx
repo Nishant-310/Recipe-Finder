@@ -5,7 +5,7 @@ const RecipeCard = ({ recipe }) => {
   const navigate = useNavigate();
 
   const handleClick = () => {
-    navigate(`/recipe/${recipe.idMeal}`);// basically link of the recipe
+    navigate(`/recipe/${recipe.idMeal}`);
   };
 
   return (
@@ -24,16 +24,16 @@ const RecipeCard = ({ recipe }) => {
       <div className="p-5">
         <div className="mb-2 flex items-center justify-between">
           <span className="rounded-full bg-amber-100 px-3 py-1 text-sm text-amber-700">
-            {recipe.strCategory}// gets from api
+            {recipe.strCategory}
           </span>
 
           <span className="text-sm text-gray-500">
-            {recipe.strArea} // gets from api
+            {recipe.strArea}
           </span>
         </div>
 
         <h3 className="text-xl font-bold text-gray-800">
-          {recipe.strMeal}// gets from api
+          {recipe.strMeal}
         </h3>
 
         <div className="mt-4 flex items-center gap-2 font-medium text-amber-600">

@@ -12,7 +12,7 @@ const Home = () => {
       setLoading(true);
 
       const response = await fetch(
-        `https://www.themealdb.com/api/json/v1/1/search.php?s=${searchTerm}`// main api url whatever we serach adds to end of it and the req goes accordingly
+        `https://www.themealdb.com/api/json/v1/1/search.php?s=${searchTerm}`
       );
 
       const data = await response.json();
